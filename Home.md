@@ -1,4 +1,4 @@
-Welcome to the shogi wiki!
+Firestore データ構造
 ```
 users
   |-{id}
