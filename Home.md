@@ -11,9 +11,9 @@
 #### 原則
 
 ```
-1行目：Prefix: 要約 (#issue番号)  
+1行目：{Prefix}: {要約} ({#issue番号})  
 2行目：空行  
-3行目：（Option）変更した理由（内容、詳細）  
+3行目：{（Option）変更した理由（内容、詳細）}  
 
 # 例1 バグ修正など
 Fix: Hello Worldできないバグを修正しました (#1)
@@ -36,6 +36,24 @@ Add: データの差分取得処理を実装しました (#3)
 |  Update  |  機能修正（バグではない） |
 |  Clean  |  リファクタリング |
 |  Remove  |  削除（ファイル、フォルダ） |
+
+### ブランチ名
+
+#### 原則
+```
+{prefix}/#{issue番号}_{要約}
+
+# 例1 機能追加・修正など
+feature/#1_hello-world
+
+# 例2 バグ修正など
+hotfix/#2_hello-world
+```
+
+| Prefix | Description |
+| -- | -- |
+| feature | 機能追加・修正など |
+| hotfix | バグ修正など |
 
 ## 2. Firebase構造
 ### Firestore データ構造
