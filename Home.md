@@ -1,8 +1,8 @@
 # 将棋カメラ／バックエンド側
 
 ## 0. 目次
-1. [Git関連規約](https://github.com/Futaba-Kosuke/shogi-camera-server/wiki/Home/_edit#1-git関連規約)
-2. [Firebase構造](https://github.com/Futaba-Kosuke/shogi-camera-server/wiki/Home/_edit#2-firebase構造)
+1. [Git関連規約](https://github.com/Futaba-Kosuke/shogi-camera-server/wiki#1-git関連規約)
+2. [Firebase構造](https://github.com/Futaba-Kosuke/shogi-camera-server/wiki#2-firebase構造)
 
 ## 1. Git関連規約
 
